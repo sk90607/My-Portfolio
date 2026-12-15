@@ -1,0 +1,15 @@
+.education__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-3);
+}
+
+.education__grid .card {
+  height: 100%;
+}
+
+.education__score {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-accent);
+}

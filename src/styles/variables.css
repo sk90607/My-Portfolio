@@ -1,0 +1,44 @@
+/* All design values live here. Change a colour or font once and the whole site updates. */
+:root {
+  /* Colours sampled from the reference screenshot */
+  --color-bg-top: #2a121f;
+  --color-bg-mid: #471e34;
+  --color-bg-bottom: #8d3b68;
+  --color-card-top: #4c1634;
+  --color-card-bottom: #2f0e20;
+  --color-hero-top: #8c295f;
+  --color-hero-bottom: #2f0e20;
+  --color-accent: #ed6d6d; /* coral nav / buttons */
+  --color-accent-hover: #ff8a85;
+  --color-text: #ffffff;
+  --color-text-muted: #e9d3df;
+  --color-border: rgba(255, 255, 255, 0.12);
+  --color-on-accent: #2a121f;
+
+  /* Fonts */
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-heading: "Playfair Display", "Times New Roman", Times, serif;
+
+  /* Font sizes */
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.75rem, 4vw, 2.5rem);
+  --text-hero: clamp(2.5rem, 7vw, 4.25rem);
+
+  /* Spacing */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 5rem;
+  --section-gap: clamp(4rem, 9vw, 7rem);
+
+  /* Shape and motion */
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --transition: 0.3s ease;
+  --container: 1140px;
+  --nav-height: 72px;
+}
